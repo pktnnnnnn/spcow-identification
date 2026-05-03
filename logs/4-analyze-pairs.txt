@@ -1,0 +1,259 @@
+================ FOLD 0 ================
+
+VAL
+==================================================
+Total pairs: 2668
+Positive: 1334 (50.00%)
+Negative: 1334 (50.00%)
+
+Camera relation:
+  Same camera : 1084 (40.63%)
+  Cross camera: 1584 (59.37%)
+
+Label x Camera relation:
+  (label, same_camera)
+    ('0', '0'): 830
+    ('1', '0'): 754
+    ('1', '1'): 580
+    ('0', '1'): 504
+
+Top camera pairs:
+  huawei+iphone: 919
+  iphone+iphone: 720
+  fuji+iphone: 378
+  huawei+huawei: 305
+  fuji+huawei: 287
+  fuji+fuji: 59
+
+TEST
+==================================================
+Total pairs: 5788
+Positive: 2894 (50.00%)
+Negative: 2894 (50.00%)
+
+Camera relation:
+  Same camera : 2160 (37.32%)
+  Cross camera: 3628 (62.68%)
+
+Label x Camera relation:
+  (label, same_camera)
+    ('1', '1'): 1118
+    ('0', '1'): 1042
+    ('1', '0'): 1776
+    ('0', '0'): 1852
+
+Top camera pairs:
+  huawei+iphone: 1708
+  iphone+iphone: 1128
+  fuji+iphone: 1076
+  fuji+huawei: 844
+  huawei+huawei: 758
+  fuji+fuji: 274
+
+================ FOLD 1 ================
+
+VAL
+==================================================
+Total pairs: 2944
+Positive: 1472 (50.00%)
+Negative: 1472 (50.00%)
+
+Camera relation:
+  Same camera : 1183 (40.18%)
+  Cross camera: 1761 (59.82%)
+
+Label x Camera relation:
+  (label, same_camera)
+    ('0', '1'): 596
+    ('1', '0'): 885
+    ('0', '0'): 876
+    ('1', '1'): 587
+
+Top camera pairs:
+  huawei+iphone: 1013
+  iphone+iphone: 681
+  huawei+huawei: 450
+  fuji+iphone: 396
+  fuji+huawei: 352
+  fuji+fuji: 52
+
+TEST
+==================================================
+Total pairs: 6706
+Positive: 3353 (50.00%)
+Negative: 3353 (50.00%)
+
+Camera relation:
+  Same camera : 2567 (38.28%)
+  Cross camera: 4139 (61.72%)
+
+Label x Camera relation:
+  (label, same_camera)
+    ('0', '0'): 2073
+    ('0', '1'): 1280
+    ('1', '0'): 2066
+    ('1', '1'): 1287
+
+Top camera pairs:
+  huawei+iphone: 2309
+  iphone+iphone: 1371
+  huawei+huawei: 1021
+  fuji+iphone: 943
+  fuji+huawei: 887
+  fuji+fuji: 175
+
+================ FOLD 2 ================
+
+VAL
+==================================================
+Total pairs: 2282
+Positive: 1141 (50.00%)
+Negative: 1141 (50.00%)
+
+Camera relation:
+  Same camera : 925 (40.53%)
+  Cross camera: 1357 (59.47%)
+
+Label x Camera relation:
+  (label, same_camera)
+    ('1', '0'): 684
+    ('0', '0'): 673
+    ('0', '1'): 468
+    ('1', '1'): 457
+
+Top camera pairs:
+  huawei+iphone: 785
+  iphone+iphone: 641
+  fuji+iphone: 354
+  huawei+huawei: 235
+  fuji+huawei: 218
+  fuji+fuji: 49
+
+TEST
+==================================================
+Total pairs: 5432
+Positive: 2716 (50.00%)
+Negative: 2716 (50.00%)
+
+Camera relation:
+  Same camera : 2039 (37.54%)
+  Cross camera: 3393 (62.46%)
+
+Label x Camera relation:
+  (label, same_camera)
+    ('0', '0'): 1775
+    ('1', '0'): 1618
+    ('0', '1'): 941
+    ('1', '1'): 1098
+
+Top camera pairs:
+  huawei+iphone: 1688
+  iphone+iphone: 1007
+  fuji+iphone: 917
+  fuji+huawei: 788
+  huawei+huawei: 785
+  fuji+fuji: 247
+
+================ FOLD 3 ================
+
+VAL
+==================================================
+Total pairs: 2824
+Positive: 1412 (50.00%)
+Negative: 1412 (50.00%)
+
+Camera relation:
+  Same camera : 1078 (38.17%)
+  Cross camera: 1746 (61.83%)
+
+Label x Camera relation:
+  (label, same_camera)
+    ('0', '0'): 890
+    ('1', '0'): 856
+    ('0', '1'): 522
+    ('1', '1'): 556
+
+Top camera pairs:
+  huawei+iphone: 1010
+  iphone+iphone: 567
+  huawei+huawei: 454
+  fuji+iphone: 375
+  fuji+huawei: 361
+  fuji+fuji: 57
+
+TEST
+==================================================
+Total pairs: 3678
+Positive: 1839 (50.00%)
+Negative: 1839 (50.00%)
+
+Camera relation:
+  Same camera : 1289 (35.05%)
+  Cross camera: 2389 (64.95%)
+
+Label x Camera relation:
+  (label, same_camera)
+    ('1', '0'): 1183
+    ('1', '1'): 656
+    ('0', '1'): 633
+    ('0', '0'): 1206
+
+Top camera pairs:
+  huawei+iphone: 1085
+  fuji+iphone: 701
+  iphone+iphone: 614
+  fuji+huawei: 603
+  huawei+huawei: 497
+  fuji+fuji: 178
+
+================ FOLD 4 ================
+
+VAL
+==================================================
+Total pairs: 2678
+Positive: 1339 (50.00%)
+Negative: 1339 (50.00%)
+
+Camera relation:
+  Same camera : 953 (35.59%)
+  Cross camera: 1725 (64.41%)
+
+Label x Camera relation:
+  (label, same_camera)
+    ('0', '1'): 451
+    ('0', '0'): 888
+    ('1', '0'): 837
+    ('1', '1'): 502
+
+Top camera pairs:
+  huawei+iphone: 749
+  fuji+huawei: 555
+  huawei+huawei: 523
+  fuji+iphone: 421
+  iphone+iphone: 282
+  fuji+fuji: 148
+
+TEST
+==================================================
+Total pairs: 4484
+Positive: 2242 (50.00%)
+Negative: 2242 (50.00%)
+
+Camera relation:
+  Same camera : 1780 (39.70%)
+  Cross camera: 2704 (60.30%)
+
+Label x Camera relation:
+  (label, same_camera)
+    ('1', '1'): 932
+    ('0', '1'): 848
+    ('0', '0'): 1394
+    ('1', '0'): 1310
+
+Top camera pairs:
+  huawei+iphone: 1518
+  iphone+iphone: 1067
+  fuji+iphone: 696
+  huawei+huawei: 601
+  fuji+huawei: 490
+  fuji+fuji: 112

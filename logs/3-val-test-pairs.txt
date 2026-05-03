@@ -1,0 +1,19 @@
+fold-0
+  val_pairs: 2668 pairs (1334 positive, 1334 negative)
+  test_pairs: 5788 pairs (2894 positive, 2894 negative)
+
+fold-1
+  val_pairs: 2944 pairs (1472 positive, 1472 negative)
+  test_pairs: 6706 pairs (3353 positive, 3353 negative)
+
+fold-2
+  val_pairs: 2282 pairs (1141 positive, 1141 negative)
+  test_pairs: 5432 pairs (2716 positive, 2716 negative)
+
+fold-3
+  val_pairs: 2824 pairs (1412 positive, 1412 negative)
+  test_pairs: 3678 pairs (1839 positive, 1839 negative)
+
+fold-4
+  val_pairs: 2678 pairs (1339 positive, 1339 negative)
+  test_pairs: 4484 pairs (2242 positive, 2242 negative)

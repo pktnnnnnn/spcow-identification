@@ -1,0 +1,6 @@
+# Need DOCKER IMAGE: nvcr.io/nvidia/pytorch:26.02-py
+
+pytorch-metric-learning
+fastapi 
+uvicorn
+python-multipart

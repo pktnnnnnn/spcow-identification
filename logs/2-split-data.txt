@@ -1,0 +1,24 @@
+Fold 0
+  TRAIN: 29 cows, 692 images, devices={'fuji': 133, 'huawei': 260, 'iphone': 299}
+  VAL: 5 cows, 117 images, devices={'fuji': 18, 'huawei': 40, 'iphone': 59}
+  TEST: 9 cows, 217 images, devices={'fuji': 46, 'huawei': 77, 'iphone': 94}
+
+Fold 1
+  TRAIN: 29 cows, 668 images, devices={'fuji': 140, 'huawei': 239, 'iphone': 289}
+  VAL: 5 cows, 116 images, devices={'fuji': 17, 'huawei': 44, 'iphone': 55}
+  TEST: 9 cows, 242 images, devices={'fuji': 40, 'huawei': 94, 'iphone': 108}
+
+Fold 2
+  TRAIN: 30 cows, 711 images, devices={'fuji': 140, 'huawei': 264, 'iphone': 307}
+  VAL: 5 cows, 108 images, devices={'fuji': 16, 'huawei': 35, 'iphone': 57}
+  TEST: 8 cows, 207 images, devices={'fuji': 41, 'huawei': 78, 'iphone': 88}
+
+Fold 3
+  TRAIN: 29 cows, 724 images, devices={'fuji': 137, 'huawei': 263, 'iphone': 324}
+  VAL: 5 cows, 120 images, devices={'fuji': 18, 'huawei': 48, 'iphone': 54}
+  TEST: 9 cows, 182 images, devices={'fuji': 42, 'huawei': 66, 'iphone': 74}
+
+Fold 4
+  TRAIN: 30 cows, 734 images, devices={'fuji': 142, 'huawei': 265, 'iphone': 327}
+  VAL: 5 cows, 114 images, devices={'fuji': 27, 'huawei': 50, 'iphone': 37}
+  TEST: 8 cows, 178 images, devices={'fuji': 28, 'huawei': 62, 'iphone': 88}
